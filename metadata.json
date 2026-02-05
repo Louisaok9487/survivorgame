@@ -1,0 +1,5 @@
+{
+  "name": "DiabloWeb",
+  "description": "A browser-based dark fantasy ARPG with loot, leveling, and AI-generated lore.",
+  "requestFramePermissions": []
+}
